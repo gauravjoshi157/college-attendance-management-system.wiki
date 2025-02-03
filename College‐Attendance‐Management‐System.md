@@ -160,11 +160,11 @@
 - **Alternatives**:
     - You could use a **unit testing framework** like **unittest** or **pytest** for more automated testing.
 
-### **Outcome**:
+### **Outcome**
 
 - TrackTally provides an efficient and reliable solution for managing attendance and making data-driven decisions.
 - The system is designed to be scalable, with future enhancements like reporting, notifications, or integration with a web interface.
 
-### **Conclusion**:
+### **Conclusion**
 
 - The project successfully addresses the challenges of attendance management, offering a valuable tool for administrative transparency in faculty salary and student exam eligibility decisions.
