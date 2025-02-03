@@ -10,7 +10,7 @@
 - **Data Persistence**: User details and attendance records are stored in JSON files, making the system data-driven and easy to maintain.
 - **Registration & Login**: New users can register, and the system checks whether a user is new or existing.
 
-***Note: This is not final outlet. It can be change in future, if the corrections needed.***
+> ***Note: This is not final outlet. It can be change in future, if the corrections needed.***
 
 **Feel Free to check the progress of the project on my Github**:https://github.com/gauravjoshi157/college-attendance-management-system
 
