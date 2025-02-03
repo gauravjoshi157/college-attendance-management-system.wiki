@@ -1,6 +1,4 @@
 # TrackTally: Attendance Tracker & Management System
-
-
 **TrackTally** is a comprehensive attendance management system designed to track the attendance of both faculty and students in a college. This system helps in managing attendance records, ensuring faculty and students meet the required attendance thresholds. The system also facilitates important decisions like salary deductions for faculty based on their attendance and determining students' eligibility to sit for exams.
 
 ### **Key Features:**
@@ -104,10 +102,9 @@
 
 ---
 
-- [ ]  **Phase 5: Reporting and Data Visualization**
+### **Phase 5: Reporting and Data Visualization**
 
-### 14. **Generate Report for Students with Low Attendance**
-
+- [ ]  14. **Generate Report for Students with Low Attendance**
 - **Concepts**: Loops, Conditional Statements
 - **Why**: Loop through students' attendance data and generate a report listing students with low attendance.
 - **Alternatives**:
